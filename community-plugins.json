@@ -308,6 +308,13 @@
     "repo": "razumihin/obsidian-fullscreen-plugin"
   },
   {
+  "id": "odaily",
+  "name": "Odaily",
+  "author": "guchang",
+  "description": "A schedule-focused Obsidian plugin for capturing ideas, managing notes and tasks, and boosting personal productivity.",
+  "repo": "guchang/Odaily"
+  },
+  {
     "id": "leader-hotkeys-obsidian",
     "name": "Leader Hotkeys",
     "author": "tgrosinger",
