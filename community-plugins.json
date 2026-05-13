@@ -24232,5 +24232,12 @@
     "author": "o1xhack",
     "description": "This plugin has not been manually reviewed by Obsidian staff. Sync your Trakt.tv watchlist, watch history, favorites, and ratings into Markdown notes — with metadata localization and detailed per-episode watch timestamps.",
     "repo": "o1xhack/obsidian-sync-trakt"
+  },
+  {
+    "id": "odaily",
+    "name": "Odaily",
+    "author": "guchang",
+    "description": "A schedule-focused Obsidian plugin for capturing ideas, managing notes and tasks, and boosting personal productivity.",
+    "repo": "guchang/Odaily"
   }
 ]
